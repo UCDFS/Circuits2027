@@ -3253,6 +3253,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 207.01) (xy 191.77 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "690caa73-4897-4b88-97ed-be9320ce0adf")
+	)
+	(wire
+		(pts
 			(xy 214.63 351.79) (xy 214.63 353.06)
 		)
 		(stroke
@@ -3300,6 +3310,16 @@
 			(type default)
 		)
 		(uuid "767558d0-2d29-4536-a98c-d6e4828466a5")
+	)
+	(wire
+		(pts
+			(xy 186.69 204.47) (xy 191.77 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "776a00fe-9549-4cde-b4fb-887c81fa6d82")
 	)
 	(wire
 		(pts
@@ -3714,6 +3734,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "Pinot_SDA"
+		(shape input)
+		(at 191.77 207.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "18b93727-8e23-46c4-9a48-9586324661e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.5437 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -4218,6 +4262,30 @@
 			)
 		)
 	)
+	(global_label "Pinot_SCL"
+		(shape input)
+		(at 191.77 204.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac30418b-f56b-4f4e-9c35-cc8e95005216")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.6042 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "3.3V"
 		(shape output)
 		(at 193.04 365.76 0)
@@ -4242,7 +4310,7 @@
 			)
 		)
 	)
-	(global_label "WS_Front_Right"
+	(global_label "WS_Front_Left"
 		(shape input)
 		(at 125.73 143.51 180)
 		(fields_autoplaced yes)
