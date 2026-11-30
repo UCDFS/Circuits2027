@@ -2983,6 +2983,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 92.71) (xy 130.81 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0878085e-9c3c-460e-bc46-ea4eae1d5004")
+	)
+	(wire
+		(pts
 			(xy 125.73 363.22) (xy 130.81 363.22)
 		)
 		(stroke
@@ -3283,6 +3293,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 199.39) (xy 130.81 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76113188-70a4-4cfa-9b9e-aa3d657eb240")
+	)
+	(wire
+		(pts
 			(xy 186.69 365.76) (xy 193.04 365.76)
 		)
 		(stroke
@@ -3430,6 +3450,16 @@
 			(type default)
 		)
 		(uuid "c56dcb05-6c36-4c42-a0f0-39b12f7c3223")
+	)
+	(wire
+		(pts
+			(xy 125.73 317.5) (xy 130.81 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d00f02db-c76c-4fbc-aaa4-2f654771bedc")
 	)
 	(wire
 		(pts
@@ -3615,7 +3645,31 @@
 			)
 		)
 	)
-	(global_label "Front_IMU_SCL"
+	(global_label "VCU_IMU_INT"
+		(shape output)
+		(at 125.73 199.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "01440718-b411-461f-872e-d3387711ee28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VCU_IMU_SDA"
 		(shape input)
 		(at 191.77 207.01 0)
 		(fields_autoplaced yes)
@@ -3707,6 +3761,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "Rear_IMU_INT"
+		(shape output)
+		(at 125.73 317.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "172fffef-ffb6-4edf-8d0a-0a0053c6f11b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -3960,7 +4038,31 @@
 		)
 		(uuid "5cede626-d314-4e62-9e4e-72040fa5178e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.4034 307.34 0)
+			(at 110 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Front_IMU_INT"
+		(shape output)
+		(at 125.73 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5e7bf691-18a9-4522-acf7-6ad0844024ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4186,7 +4288,7 @@
 			)
 		)
 	)
-	(global_label "Front_IMU_SDA"
+	(global_label "VCU_IMU_SCL"
 		(shape input)
 		(at 191.77 204.47 0)
 		(fields_autoplaced yes)
@@ -4605,7 +4707,7 @@
 		)
 		(uuid "ea588e34-cf1a-475b-a136-d0eaa8e66811")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.101 304.8 0)
+			(at 110 304.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
