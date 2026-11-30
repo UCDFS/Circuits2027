@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Front_Node")(type "KiCad")(uri "${KIPRJMOD}/Front_Node.kicad_sym")(options "")(descr "Project symbols: TPS7B4250-Q1, TCAN1044AV-Q1"))
+  (lib (name "teensy")(type "KiCad")(uri "${KIPRJMOD}/../Kicad_Libraries/symbols/teensy.kicad_sym")(options "")(descr "UCDFS team library"))
+  (lib (name "TEC_2-1211")(type "KiCad")(uri "${KIPRJMOD}/../Kicad_Libraries/symbols/TEC_2-1211.kicad_sym")(options "")(descr "UCDFS team library"))
+  (lib (name "usini_sensors")(type "KiCad")(uri "${KIPRJMOD}/../Kicad_Libraries/symbols/usini_sensors.kicad_sym")(options "")(descr "UCDFS team library"))
+)

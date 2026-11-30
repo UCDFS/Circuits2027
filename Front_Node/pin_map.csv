@@ -1,0 +1,16 @@
+Teensy_pin,ADC,Signal
+0,,CAN1_RX_CAN2_controller
+1,,CAN1_TX_CAN2_controller
+2,,WS_Front_Left_inverted
+3,,WS_Front_Right_inverted
+4,,Front_MPU_INT
+14,A0,APPS1
+15,A1,APPS2
+16,A2,BPS_Front
+17,A3,5V_APPS1_MON
+18,A4,Front_MPU_SDA
+19,A5,Front_MPU_SCL
+20,A6,Sus_Front_Left
+21,A7,Sus_Front_Right
+22,A8,5V_APPS2_MON
+23,A9,BPS_GND_REF

@@ -1,0 +1,30 @@
+ERC report (2026-11-30T15:00:50, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(50.80 mm, 88.90 mm): Symbol D4 [LED]
+[lib_symbol_issues]: Symbol 'Q_NPN_BEC' not found in symbol library 'Device'
+    ; warning
+    @(243.84 mm, 228.60 mm): Symbol Q1 [Q_NPN_BEC]
+[lib_symbol_issues]: Symbol 'Q_NPN_BEC' not found in symbol library 'Device'
+    ; warning
+    @(243.84 mm, 264.16 mm): Symbol Q2 [Q_NPN_BEC]
+[lib_symbol_mismatch]: Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'
+    ; warning
+    @(299.72 mm, 121.92 mm): Symbol JP1 [SolderJumper_2_Open]
+[lib_symbol_mismatch]: Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'
+    ; warning
+    @(342.90 mm, 121.92 mm): Symbol JP2 [SolderJumper_2_Open]
+[lib_symbol_mismatch]: Symbol 'NUP2105L' doesn't match copy in library 'Power_Protection'
+    ; warning
+    @(383.54 mm, 99.06 mm): Symbol D5 [NUP2105L]
+
+ ** ERC messages: 6  Errors 0  Warnings 6
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

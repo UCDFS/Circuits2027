@@ -1,0 +1,7 @@
+Checked 299 PCB pads against fresh schematic netlist: all match.
+Verified all 15 front-node signal assignments.
+Only U1 physical pads 24, 27, 28 changed net.
+Brake harness RH1/RH2/SP1 remain off-board; J9 has no supply pin.
+(('U1', '24'), '/Sus_Front_Left_3.3V', '/5V_APPS1_MON')
+(('U1', '27'), '/Sus_Front_Right_3.3V', '/Sus_Front_Left_3.3V')
+(('U1', '28'), '/5V_APPS1_MON', '/Sus_Front_Right_3.3V')
